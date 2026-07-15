@@ -13,4 +13,6 @@ __pycache__/
 *.laz
 *.tif.aux.xml
 
+#ignore data folder
 data/
+van_norden/
