@@ -3,3 +3,9 @@
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
+
+# misc
+*.zip
+*.xml
+*.png
+*.jpg
